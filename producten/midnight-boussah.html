@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="nl" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#3D2418" />
+  <meta name="description" content="BOUSSAH lipgloss — natuurlijk, handgegoten, Arabisch geïnspireerd." />
+  <title>BOUSSAH</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Amiri:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+
+<body>
+
+  <div class="promo-bar"><span data-i18n="promo">Gratis verzending vanaf €45 — Handmatig gegoten in kleine batches</span></div>
+
+  <header class="nav">
+    <nav class="container nav-inner">
+      <ul class="nav-links">
+        <li><a href="../collectie.html" data-i18n="nav.collection">Collectie</a></li>
+        <li><a href="../ingredienten.html" data-i18n="nav.ingredients">Ingrediënten</a></li>
+        <li><a href="../verhaal.html" data-i18n="nav.story">Het Verhaal</a></li>
+      </ul>
+      <a href="../index.html" class="nav-brand"><span class="arabic">بوسة</span><span class="wordmark">BOUSSAH</span></a>
+      <div class="nav-actions">
+        <div class="lang-switch"><button data-lang="nl" class="active">NL</button><button data-lang="ar" class="ar">عربي</button></div>
+        <button class="icon-btn mobile-toggle" id="menuOpen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+        <button class="icon-btn" aria-label="Zoeken"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="7"/><path stroke-linecap="round" d="m20 20-3.5-3.5"/></svg></button>
+        <button class="icon-btn" aria-label="Account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg></button>
+        <button class="icon-btn" id="cartBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linejoin="round" d="M6 7h12l-1.5 12.5A2 2 0 0 1 14.5 21H9.5a2 2 0 0 1-2-1.5L6 7Z"/><path stroke-linecap="round" d="M9 7a3 3 0 1 1 6 0"/></svg><span class="cart-count" id="cartCount" hidden>0</span></button>
+      </div>
+    </nav>
+  </header>
+
+  <aside class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <button class="close icon-btn" id="menuClose"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" d="m6 6 12 12M18 6 6 18"/></svg></button>
+    <ul>
+      <li><a href="../collectie.html" data-i18n="nav.collection">Collectie</a></li>
+      <li><a href="../ingredienten.html" data-i18n="nav.ingredients">Ingrediënten</a></li>
+      <li><a href="../verhaal.html" data-i18n="nav.story">Het Verhaal</a></li>
+    </ul>
+    <div class="mobile-lang"><strong data-i18n="nav.lang">Taal</strong><div class="lang-switch" style="display:inline-flex;"><button data-lang="nl" class="active">NL</button><button data-lang="ar" class="ar">عربي</button></div></div>
+    <div class="footer-mm">بوسة · The Art of a Kiss</div>
+  </aside>
+
+  <section class="pdp">
+    <div class="container">
+      <div class="breadcrumb" style="margin-bottom: clamp(20px, 3vw, 32px);">
+        <a href="../index.html" data-i18n="crumb.home">Home</a>
+        <span class="sep">/</span>
+        <a href="../collectie.html" data-i18n="crumb.coll">Collectie</a>
+        <span class="sep">/</span>
+        <span id="crumbProduct"></span>
+      </div>
+
+      <div class="pdp-grid">
+        <!-- Gallery -->
+        <div class="pdp-gallery">
+          <div class="pdp-main"><img id="pdpMainImg" src="" alt="" /></div>
+          <div class="pdp-thumbs" id="pdpThumbs"></div>
+        </div>
+
+        <!-- Info -->
+        <div class="pdp-info">
+          <div class="arabic" id="pdpArabic"></div>
+          <h1 id="pdpName"></h1>
+          <div class="shade-label" id="pdpShade"></div>
+
+          <div class="pdp-price-row">
+            <div class="pdp-price" id="pdpPrice"></div>
+            <span class="pdp-tag" id="pdpTag" hidden></span>
+          </div>
+
+          <p class="pdp-desc" id="pdpDesc"></p>
+
+          <div class="shade-picker">
+            <span class="label" data-i18n="pdp.shade.pick">Kies een shade</span>
+            <div class="shade-options" id="shadeOpts"></div>
+          </div>
+
+          <div class="pdp-cta">
+            <div class="qty-picker" aria-label="Aantal">
+              <button data-pdp-qty="-1" aria-label="−">−</button>
+              <span id="pdpQty">1</span>
+              <button data-pdp-qty="1" aria-label="+">+</button>
+            </div>
+            <button class="btn btn-primary" id="pdpAddBtn">
+              <span data-i18n="pdp.add">Voeg toe aan mandje</span>
+              <span style="opacity:0.7;">·</span>
+              <span id="pdpAddPrice"></span>
+            </button>
+          </div>
+
+          <div class="pdp-trust">
+            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3 7h13v9H3zM16 11h4l1 2v3h-5zM7 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM18 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/></svg><span data-i18n="pdp.trust.1">Gratis verzending vanaf €45</span></div>
+            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 2v6m0 0c-3 0-6 3-6 7v7h12v-7c0-4-3-7-6-7Z"/></svg><span data-i18n="pdp.trust.2">Handgegoten in kleine batches</span></div>
+            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 2C9 6 9 11 12 14c3-3 3-8 0-12ZM5 14c0 5 3 8 7 8s7-3 7-8c-3 0-4 1-7 3-3-2-4-3-7-3Z"/></svg><span data-i18n="pdp.trust.3">100% natuurlijke ingrediënten</span></div>
+            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m4 12 6-8h4l6 8-6 8h-4z"/></svg><span data-i18n="pdp.trust.4">30 dagen retourrecht</span></div>
+          </div>
+
+          <div class="accordion">
+            <details open>
+              <summary data-i18n="pdp.acc.desc">Beschrijving</summary>
+              <div class="acc-body"><p id="pdpAccDesc"></p></div>
+            </details>
+            <details>
+              <summary data-i18n="pdp.acc.ing">Ingrediënten</summary>
+              <div class="acc-body"><p data-i18n="pdp.ing.list">Caprylic/Capric Triglyceride...</p></div>
+            </details>
+            <details>
+              <summary data-i18n="pdp.acc.use">Gebruik</summary>
+              <div class="acc-body">
+                <ul>
+                  <li data-i18n="pdp.use.1">Draai de dop open.</li>
+                  <li data-i18n="pdp.use.2">Breng een dunne laag aan.</li>
+                  <li data-i18n="pdp.use.3">Druk lippen zacht samen.</li>
+                </ul>
+              </div>
+            </details>
+            <details>
+              <summary data-i18n="pdp.acc.ship">Verzending & Retour</summary>
+              <div class="acc-body">
+                <p data-i18n="cart.note">Gratis verzending vanaf €45 — 30 dagen retourrecht.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Related -->
+  <section class="related">
+    <div class="container">
+      <h2 data-i18n="pdp.related">Andere shades die je misschien leuk vindt</h2>
+      <div class="product-grid" id="relatedGrid"></div>
+    </div>
+  </section>
+
+  <!-- Ritual -->
+  <section class="ritual">
+    <div class="container ritual-grid">
+      <div class="ritual-image reveal"><img src="../assets/ritual-quote.png" alt="A kiss is a secret" /></div>
+      <div class="ritual-copy reveal">
+        <div class="arabic-quote">قُبلةٌ سرٌّ يَنطِقُ بهِ القلبُ</div>
+        <blockquote data-i18n-html="rit.quote">"A kiss is a secret <em>spoken by the heart</em>."</blockquote>
+        <div class="divider-ornament"><span class="line"></span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 14 10 22 12 14 14 12 22 10 14 2 12 10 10Z"/></svg><span class="line"></span></div>
+        <p style="color:var(--c-mocha);font-size:17px;" data-i18n="rit.sub">Meer dan een gloss, het is een gevoel.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><div class="arabic">بوسة</div><div class="wordmark">BOUSSAH</div><p data-i18n="foot.brand">Natuurlijke lipgloss.</p></div>
+        <div><h4 data-i18n="foot.shop">Shop</h4><ul>
+          <li><a href="../collectie.html" data-i18n="foot.all">Alle producten</a></li>
+          <li><a href="habibi-glow.html">Habibi Glow</a></li>
+          <li><a href="rose-mirage.html">Rose Mirage</a></li>
+          <li><a href="golden-dusk.html">Golden Dusk</a></li>
+          <li><a href="midnight-boussah.html">Midnight Boussah</a></li>
+        </ul></div>
+        <div><h4 data-i18n="foot.house">Het Huis</h4><ul>
+          <li><a href="../verhaal.html" data-i18n="nav.story">Het Verhaal</a></li>
+          <li><a href="../ingredienten.html" data-i18n="nav.ingredients">Ingrediënten</a></li>
+        </ul></div>
+        <div><h4 data-i18n="foot.cs">Klantenservice</h4><ul>
+          <li><a href="#" data-i18n="foot.ship">Verzending</a></li>
+          <li><a href="#" data-i18n="foot.ret">Retourneren</a></li>
+          <li><a href="#" data-i18n="foot.faq">FAQ</a></li>
+        </ul></div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="foot.copy">© 2026 BOUSSAH.</span>
+        <div class="socials"><a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a></div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <header class="cart-head"><h3 data-i18n="cart.title">Jouw Boussah</h3><button class="icon-btn" id="cartClose"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" d="m6 6 12 12M18 6 6 18"/></svg></button></header>
+    <div class="cart-body" id="cartBody"></div>
+    <footer class="cart-foot" id="cartFoot" hidden>
+      <div class="cart-totals"><span data-i18n="cart.sub">Subtotaal</span><span id="subTotal">€0,00</span></div>
+      <div class="cart-totals"><span data-i18n="cart.ship">Verzending</span><span id="ship">Gratis</span></div>
+      <div class="cart-totals grand"><span data-i18n="cart.tot">Totaal</span><span id="grandTotal">€0,00</span></div>
+      <button class="btn btn-primary" data-i18n="cart.checkout">Naar de checkout</button>
+      <small data-i18n="cart.note">Veilig betalen</small>
+    </footer>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m5 12 5 5L20 7"/></svg>
+    <span id="toastText">Toegevoegd</span>
+  </div>
+
+  <script src="../assets/js/app.js"></script>
+  <script>
+    /* Resolve product from filename */
+    const pid = window.location.pathname.split('/').pop().replace('.html', '');
+    const product = SHADES.find(p => p.id === pid) || SHADES[0];
+    let pdpQty = 1;
+
+    function renderPDP() {
+      const dict = I18N[LANG];
+
+      document.title = `${product.name} · BOUSSAH`;
+
+      document.getElementById('pdpMainImg').src = '../' + product.img;
+      document.getElementById('pdpMainImg').alt = `${product.name} — ${dict[product.shadeKey]}`;
+      document.getElementById('pdpArabic').textContent = product.arabic;
+      document.getElementById('pdpName').textContent = product.name;
+      document.getElementById('pdpShade').textContent = dict[product.shadeKey];
+      document.getElementById('pdpPrice').textContent = fmt(product.price);
+      document.getElementById('pdpDesc').textContent = dict[product.descKey];
+      document.getElementById('pdpAddPrice').textContent = fmt(product.price * pdpQty);
+      document.getElementById('pdpQty').textContent = pdpQty;
+      document.getElementById('pdpAccDesc').textContent = dict[product.descKey];
+      document.getElementById('crumbProduct').textContent = product.name;
+
+      const tag = document.getElementById('pdpTag');
+      if (product.badge) { tag.hidden = false; tag.textContent = dict[product.badge]; }
+      else { tag.hidden = true; }
+
+      /* Shade picker (links to siblings) */
+      document.getElementById('shadeOpts').innerHTML = SHADES.map(p => `
+        <a href="${p.id}.html" class="shade-option ${p.id === product.id ? 'active' : ''}" aria-label="${p.name}">
+          <span class="dot" style="background: linear-gradient(160deg, ${p.liquid[0]} 0%, ${p.liquid[1]} 100%)"></span>
+          <span>${p.name}</span>
+        </a>
+      `).join('');
+
+      /* Thumbnails (current product big + other 3 small as variants) */
+      const thumbs = [product, ...SHADES.filter(p => p.id !== product.id)];
+      document.getElementById('pdpThumbs').innerHTML = thumbs.slice(0, 4).map((p, i) => `
+        <div class="pdp-thumb ${i === 0 ? 'active' : ''}" data-thumb="${'../' + p.img}" data-link="${p.id}.html">
+          <img src="${'../' + p.img}" alt="${p.name}">
+        </div>
+      `).join('');
+
+      /* Related */
+      document.getElementById('relatedGrid').innerHTML = SHADES.filter(p => p.id !== product.id).map(p => productCard(p)).join('');
+    }
+
+    document.addEventListener('click', e => {
+      const t = e.target.closest('.pdp-thumb[data-thumb]');
+      if (t) {
+        document.querySelectorAll('.pdp-thumb').forEach(x => x.classList.toggle('active', x === t));
+        document.getElementById('pdpMainImg').src = t.dataset.thumb;
+      }
+      const q = e.target.closest('[data-pdp-qty]');
+      if (q) {
+        pdpQty = Math.max(1, pdpQty + parseInt(q.dataset.pdpQty, 10));
+        document.getElementById('pdpQty').textContent = pdpQty;
+        document.getElementById('pdpAddPrice').textContent = fmt(product.price * pdpQty);
+      }
+      if (e.target.closest('#pdpAddBtn')) {
+        addToCart(product.id, pdpQty);
+      }
+    });
+
+    onLangChange = () => renderPDP();
+    document.addEventListener('DOMContentLoaded', renderPDP);
+  </script>
+</body>
+</html>

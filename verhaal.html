@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="nl" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#3D2418" />
+  <meta name="description" content="Het verhaal achter BOUSSAH — natuurlijke lipgloss met Arabische roots." />
+  <title>Het Verhaal — BOUSSAH</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Amiri:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+
+  <div class="promo-bar"><span data-i18n="promo">Gratis verzending vanaf €45 — Handmatig gegoten in kleine batches</span></div>
+
+  <header class="nav">
+    <nav class="container nav-inner">
+      <ul class="nav-links">
+        <li><a href="collectie.html" data-i18n="nav.collection">Collectie</a></li>
+        <li><a href="ingredienten.html" data-i18n="nav.ingredients">Ingrediënten</a></li>
+        <li><a href="verhaal.html" class="active" data-i18n="nav.story">Het Verhaal</a></li>
+      </ul>
+      <a href="index.html" class="nav-brand"><span class="arabic">بوسة</span><span class="wordmark">BOUSSAH</span></a>
+      <div class="nav-actions">
+        <div class="lang-switch"><button data-lang="nl" class="active">NL</button><button data-lang="ar" class="ar">عربي</button></div>
+        <button class="icon-btn mobile-toggle" aria-label="Menu" id="menuOpen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+        <button class="icon-btn" aria-label="Zoeken"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="7"/><path stroke-linecap="round" d="m20 20-3.5-3.5"/></svg></button>
+        <button class="icon-btn" aria-label="Account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg></button>
+        <button class="icon-btn" aria-label="Winkelmandje" id="cartBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linejoin="round" d="M6 7h12l-1.5 12.5A2 2 0 0 1 14.5 21H9.5a2 2 0 0 1-2-1.5L6 7Z"/><path stroke-linecap="round" d="M9 7a3 3 0 1 1 6 0"/></svg><span class="cart-count" id="cartCount" hidden>0</span></button>
+      </div>
+    </nav>
+  </header>
+
+  <aside class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <button class="close icon-btn" id="menuClose"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" d="m6 6 12 12M18 6 6 18"/></svg></button>
+    <ul>
+      <li><a href="collectie.html" data-i18n="nav.collection">Collectie</a></li>
+      <li><a href="ingredienten.html" data-i18n="nav.ingredients">Ingrediënten</a></li>
+      <li><a href="verhaal.html" data-i18n="nav.story">Het Verhaal</a></li>
+    </ul>
+    <div class="mobile-lang"><strong data-i18n="nav.lang">Taal</strong><div class="lang-switch" style="display:inline-flex;"><button data-lang="nl" class="active">NL</button><button data-lang="ar" class="ar">عربي</button></div></div>
+    <div class="footer-mm">بوسة · The Art of a Kiss</div>
+  </aside>
+
+  <!-- Page header -->
+  <section class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html" data-i18n="crumb.home">Home</a>
+        <span class="sep">/</span>
+        <span data-i18n="nav.story">Het Verhaal</span>
+      </div>
+      <div class="arabic">بوسة</div>
+      <h1 data-i18n="page.story.title">Het Verhaal</h1>
+      <p data-i18n="page.story.sub">Een Arabische kus, gegoten in glans.</p>
+    </div>
+  </section>
+
+  <!-- Section 1: Story origin -->
+  <section class="story">
+    <div class="container story-grid">
+      <div class="story-image reveal">
+        <img src="assets/story-box.png" alt="BOUSSAH box op zijde" />
+        <span class="story-badge arabic" data-i18n="story.badge">بوسة</span>
+      </div>
+      <div class="story-copy reveal">
+        <span class="eyebrow" data-i18n="story.eyebrow">Het verhaal</span>
+        <h2 data-i18n="story.q1.title">Een grootmoeder, een kus, een idee.</h2>
+        <p data-i18n="story.q1.p1">Het idee voor BOUSSAH ontstond in een keuken die rook naar roos en kardemom.</p>
+        <p data-i18n="story.q1.p2">Ik miste dat. De zorg, de tijd, het ritueel.</p>
+        <div class="signature"><span data-i18n="story.sig">— Met liefde</span><small data-i18n="story.sig.sub">The Founder · BOUSSAH</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values -->
+  <section class="values">
+    <div class="container">
+      <div class="values-grid">
+        <div class="value reveal">
+          <div class="value-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 2C9 6 9 11 12 14c3-3 3-8 0-12Z"/><path stroke-linecap="round" stroke-linejoin="round" d="M4 14c0 6 4 8 8 8s8-2 8-8c-3 0-5 1-8 3-3-2-5-3-8-3Z"/></svg></div>
+          <h3 data-i18n="val.1.h">Natuurlijk</h3>
+          <p data-i18n="val.1.p">Alleen ingrediënten die je kunt uitspreken.</p>
+        </div>
+        <div class="value reveal">
+          <div class="value-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3 4 7v6c0 5 3.5 7.5 8 9 4.5-1.5 8-4 8-9V7l-8-4Z"/></svg></div>
+          <h3 data-i18n="val.2.h">Handgegoten</h3>
+          <p data-i18n="val.2.p">Iedere fles persoonlijk gevuld in kleine batches.</p>
+        </div>
+        <div class="value reveal">
+          <div class="value-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 22s-8-5-8-12a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 7-8 12-10 12Z"/></svg></div>
+          <h3 data-i18n="val.3.h">Cultureel</h3>
+          <p data-i18n="val.3.p">Een eerbetoon aan Arabische schoonheidsrituelen.</p>
+        </div>
+        <div class="value reveal">
+          <div class="value-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" d="M9 12a3 3 0 0 0 6 0"/></svg></div>
+          <h3 data-i18n="val.4.h">Verzorgend</h3>
+          <p data-i18n="val.4.p">Meer dan glans — voeding voor je lippen.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Why BOUSSAH -->
+  <section class="story">
+    <div class="container story-grid" style="direction: rtl;">
+      <div class="story-copy reveal" style="direction:ltr">
+        <span class="eyebrow" data-i18n="story.eyebrow">Het verhaal</span>
+        <h2 data-i18n="story.q2.title">Waarom BOUSSAH?</h2>
+        <p data-i18n="story.q2.p1">In het Arabisch betekent بوسة (boussah) "een kus" — een woord vol intimiteit.</p>
+        <p data-i18n="story.q2.p2">Voor de Arabische diaspora is het ook iets meer: een herinnering aan de stem van oma.</p>
+      </div>
+      <div class="story-image reveal" style="direction:ltr">
+        <img src="assets/ritual-quote.png" alt="A kiss is a secret spoken by the heart" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: How it's made -->
+  <section class="story" style="background: var(--c-cream-2);">
+    <div class="container story-grid">
+      <div class="story-image reveal">
+        <img src="assets/collection-hero.png" alt="De BOUSSAH collectie" />
+      </div>
+      <div class="story-copy reveal">
+        <span class="eyebrow" data-i18n="story.eyebrow">Het verhaal</span>
+        <h2 data-i18n="story.q3.title">Hoe het gemaakt wordt.</h2>
+        <p data-i18n="story.q3.p1">Onze formule is gebaseerd op een traditionele recept.</p>
+        <p data-i18n="story.q3.p2">Wij testen niet op dieren. Wij gebruiken geen palmolie.</p>
+        <a href="ingredienten.html" class="btn btn-ghost" style="margin-top:14px" data-i18n="coll.view">Bekijk</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ritual quote -->
+  <section class="ritual">
+    <div class="container ritual-grid">
+      <div class="ritual-image reveal"><img src="assets/ritual-quote.png" alt="A kiss is a secret" /></div>
+      <div class="ritual-copy reveal">
+        <div class="arabic-quote">قُبلةٌ سرٌّ يَنطِقُ بهِ القلبُ</div>
+        <blockquote data-i18n-html="rit.quote">"A kiss is a secret <em>spoken by the heart</em>."</blockquote>
+        <div class="divider-ornament"><span class="line"></span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 14 10 22 12 14 14 12 22 10 14 2 12 10 10Z"/></svg><span class="line"></span></div>
+        <p style="color:var(--c-mocha);font-size:17px;" data-i18n="rit.sub">Meer dan een gloss, het is een gevoel.</p>
+        <cite data-i18n="rit.cite">— Een dagelijks ritueel</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="container cta-inner">
+      <span class="eyebrow" style="color:var(--c-gold-soft);" data-i18n="cta.eyebrow">Word een Boussah Insider</span>
+      <h2 data-i18n="cta.title">Eerste in lijn voor nieuwe shades.</h2>
+      <p data-i18n="cta.desc">Geen spam — alleen rituelen en early access.</p>
+      <form class="cta-form" id="newsletter" novalidate>
+        <input type="email" placeholder="jouw@email.com" required data-i18n-ph="cta.ph" />
+        <button type="submit" data-i18n="cta.button">Aanmelden</button>
+      </form>
+      <p class="cta-small" data-i18n="cta.small">Door je aan te melden ga je akkoord met onze privacy policy.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="arabic">بوسة</div>
+          <div class="wordmark">BOUSSAH</div>
+          <p data-i18n="foot.brand">Natuurlijke lipgloss. Handgegoten in Nederland.</p>
+        </div>
+        <div><h4 data-i18n="foot.shop">Shop</h4><ul>
+          <li><a href="collectie.html" data-i18n="foot.all">Alle producten</a></li>
+          <li><a href="producten/habibi-glow.html">Habibi Glow</a></li>
+          <li><a href="producten/rose-mirage.html">Rose Mirage</a></li>
+          <li><a href="producten/golden-dusk.html">Golden Dusk</a></li>
+          <li><a href="producten/midnight-boussah.html">Midnight Boussah</a></li>
+        </ul></div>
+        <div><h4 data-i18n="foot.house">Het Huis</h4><ul>
+          <li><a href="verhaal.html" data-i18n="nav.story">Het Verhaal</a></li>
+          <li><a href="ingredienten.html" data-i18n="nav.ingredients">Ingrediënten</a></li>
+        </ul></div>
+        <div><h4 data-i18n="foot.cs">Klantenservice</h4><ul>
+          <li><a href="#" data-i18n="foot.ship">Verzending</a></li>
+          <li><a href="#" data-i18n="foot.ret">Retourneren</a></li>
+          <li><a href="#" data-i18n="foot.faq">FAQ</a></li>
+        </ul></div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="foot.copy">© 2026 BOUSSAH. Alle rechten voorbehouden.</span>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linejoin="round" d="M14 4v9.5a3.5 3.5 0 1 1-3.5-3.5"/><path stroke-linejoin="round" d="M14 4c.5 2.5 2 4 4.5 4.5"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <header class="cart-head"><h3 data-i18n="cart.title">Jouw Boussah</h3><button class="icon-btn" id="cartClose"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" d="m6 6 12 12M18 6 6 18"/></svg></button></header>
+    <div class="cart-body" id="cartBody"></div>
+    <footer class="cart-foot" id="cartFoot" hidden>
+      <div class="cart-totals"><span data-i18n="cart.sub">Subtotaal</span><span id="subTotal">€0,00</span></div>
+      <div class="cart-totals"><span data-i18n="cart.ship">Verzending</span><span id="ship">Gratis</span></div>
+      <div class="cart-totals grand"><span data-i18n="cart.tot">Totaal</span><span id="grandTotal">€0,00</span></div>
+      <button class="btn btn-primary" data-i18n="cart.checkout">Naar de checkout</button>
+      <small data-i18n="cart.note">Veilig betalen · Gratis verzending vanaf €45</small>
+    </footer>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m5 12 5 5L20 7"/></svg>
+    <span id="toastText">Toegevoegd</span>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
